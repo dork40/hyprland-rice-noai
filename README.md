@@ -1,9 +1,9 @@
-<h1 align="center">wire <sub>no AI</sub></h1>
+<h1 align="center">Obsidian <sub>no AI</sub></h1>
 
 <p align="center">
   A complete Hyprland desktop in one command.<br>
   Black, glassy, minimal. Four looks, one key to switch.<br>
-  The same desktop as <a href="https://github.com/dork40/hyprland-rice">wire</a>, without the AI assistant keys.
+  The same desktop as <a href="https://github.com/dork40/hyprland-rice">Obsidian</a>, without the AI assistant keys.
 </p>
 
 <p align="center">
