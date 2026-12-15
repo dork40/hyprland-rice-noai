@@ -21,12 +21,13 @@
 
 ## Install
 
+One command (run it again to update):
+
 ```sh
-git clone https://github.com/dork40/hyprland-rice-noai.git ~/hyprland-rice-noai 2>/dev/null || git -C ~/hyprland-rice-noai pull
-~/hyprland-rice-noai/install.sh
+git clone https://github.com/dork40/hyprland-rice-noai.git ~/hyprland-rice-noai 2>/dev/null || git -C ~/hyprland-rice-noai pull; ~/hyprland-rice-noai/install.sh
 ```
 
-Same lines to update. It installs Hyprland and everything the desktop uses for your distro, backs
+It installs Hyprland and everything the desktop uses for your distro, backs
 up your old configs to `~/.config-rice-original` (`./install.sh --restore` puts them back), sets up the login screen, and asks two
 things: laptop or PC, and which graphics card. Reboot, pick **Hyprland** at the login screen, done.
 
