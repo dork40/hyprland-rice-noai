@@ -377,6 +377,17 @@ hl.window_rule({
     no_focus = true,
 })
 
+-- Menus and tooltips of X11 apps (Chrome, Steam) are nameless windows with a see-through edge for their shadow:
+-- blurring that edge draws a foggy box around the menu
+hl.window_rule({
+    name  = "x11-popups",
+    match = { title = "^$", xwayland = true, float = true },
+
+    no_blur   = true,
+    no_shadow = true,
+    rounding  = 0,
+})
+
 -- Layer rules also return a handle.
 -- local overlayLayerRule = hl.layer_rule({
 --     name  = "no-anim-overlay",
